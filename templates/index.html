@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Support Chatbot</title>
+</head>
+<body style="font-family:Arial; padding:20px;">
+    <h2>Customer Support Chatbot</h2>
+
+    <form method="POST">
+        <input type="text" name="msg" placeholder="Ask something…" style="width:300px; padding:5px;">
+        <button type="submit">Send</button>
+    </form>
+
+    {% if bot_reply %}
+    <p><b>Bot:</b> {{ bot_reply }}</p>
+    {% endif %}
+</body>
+</html>
